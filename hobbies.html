@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hobbies - Cody Nelson</title>
+    <link rel="stylesheet" href="CSS/styles.css">
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            min-height: 100vh;
+            background: linear-gradient(135deg, #2B5329 0%, #ffffff 100%);
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        nav {
+            background: rgba(255, 255, 255, 0.95);
+            padding: 1rem;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+            margin: 0;
+            padding: 0;
+        }
+
+        nav a {
+            color: #2B5329;
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s ease;
+        }
+
+        nav a:hover {
+            color: #1a321a;
+        }
+
+        .hobby-cards {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 2rem;
+            max-width: 1200px;
+            margin: 2rem auto;
+            padding: 0 2rem;
+        }
+
+        .hobby-card {
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 1rem;
+            overflow: hidden;
+            box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .hobby-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+        }
+
+        .hobby-card img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+        }
+
+        .hobby-card .content {
+            padding: 1.5rem;
+        }
+
+        .hobby-card h2 {
+            color: #2B5329;
+            margin: 0 0 1rem 0;
+            font-size: 1.5rem;
+        }
+
+        .hobby-card p {
+            color: #4a4a4a;
+            margin: 0 0 1rem 0;
+            line-height: 1.6;
+        }
+
+        .hobby-card p.memory {
+            color: #2B5329;
+            font-size: 0.95rem;
+            border-top: 1px solid rgba(43, 83, 41, 0.2);
+            padding-top: 1rem;
+            margin-top: 1rem;
+            font-style: italic;
+        }
+
+        @media (max-width: 1024px) {
+            .hobby-cards {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 768px) {
+            .hobby-cards {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="hobbies.html">Hobbies</a></li>
+            <li><a href="discover.html">Discover UMD</a></li>
+            <li><a href="resume.html">Resume</a></li>
+            <li><a href="career.html">Career</a></li>
+            <li><a href="game.html">Game</a></li>
+        </ul>
+    </nav>
+    <main>
+        <div class="hobby-cards">
+            <!-- Hobby 1: Traveling -->
+            <div class="hobby-card">
+                <img src="images/travel.jpg" alt="Mountain lake landscape during travel">
+                <div class="content">
+                    <h2>Traveling</h2>
+                    <p>I love traveling because I get to see lots of new places and see lots of cool landmarks. Each journey brings new adventures and breathtaking views like this mountain lake.</p>
+                    <p class="memory">My favorite travel memory is visiting Glacier with all my great friends. The stunning landscapes and shared adventures made it an unforgettable experience.</p>
+                </div>
+            </div>
+
+            <!-- Hobby 2: Friends -->
+            <div class="hobby-card">
+                <img src="images/friends.jpg" alt="Group photo with friends">
+                <div class="content">
+                    <h2>Spending Time with Friends</h2>
+                    <p>I love hanging out with my friends and spending quality time with them. Having lifelong friends and meaningful connections is very important to me. These relationships bring joy, support, and countless memorable moments to my life.</p>
+                    <p class="memory">My favorite memory is running track with my friends every day after school. Those daily practices created lasting bonds and unforgettable moments together.</p>
+                </div>
+            </div>
+
+            <!-- Hobby 3: Pickleball -->
+            <div class="hobby-card">
+                <img src="images/pickleball.jpg" alt="Playing pickleball with friends">
+                <div class="content">
+                    <h2>Pickleball</h2>
+                    <p>I love playing pickleball because it's a great way to stay active and healthy. It's an incredibly fun and competitive sport that's accessible to anyone, regardless of their athletic background. The combination of strategy, skill, and social interaction makes it the perfect activity.</p>
+                    <p class="memory">My favorite memory is playing intense 1-on-1 games against my friend Jacob. These matches are always competitive and fun!</p>
+                </div>
+            </div>
+        </div>
+    </main>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Hobbies</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 min-h-screen flex flex-col items-center p-8">
+
+  <h1 class="text-4xl font-bold mb-10 text-gray-800">My Hobbies</h1>
+
+  <div class="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-6xl w-full">
+    
+    <!-- Hobby 1: Pickleball -->
+    <div class="bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-2xl transition duration-300">
+      <img src="https://via.placeholder.com/400x250?text=Pickleball" alt="Playing Pickleball" class="w-full h-56 object-cover">
+      <div class="p-5">
+        <h2 class="text-2xl font-semibold mb-2 text-gray-700">Playing Pickleball</h2>
+        <p class="text-gray-600">
+          I love playing pickleball with friends and family. It’s a fun way to stay active, improve coordination, and enjoy some friendly competition.
+        </p>
+      </div>
+    </div>
+
+    <!-- Hobby 2: Running -->
+    <div class="bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-2xl transition duration-300">
+      <img src="https://via.placeholder.com/400x250?text=Running" alt="Running" class="w-full h-56 object-cover">
+      <div class="p-5">
+        <h2 class="text-2xl font-semibold mb-2 text-gray-700">Running</h2>
+        <p class="text-gray-600">
+          Running helps me clear my mind, challenge myself, and maintain a healthy lifestyle. I enjoy running outdoors, especially in the morning.
+        </p>
+      </div>
+    </div>
+
+    <!-- Hobby 3: Friends -->
+    <div class="bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-2xl transition duration-300">
+      <img src="https://via.placeholder.com/400x250?text=Friends" alt="Spending Time with Friends" class="w-full h-56 object-cover">
+      <div class="p-5">
+        <h2 class="text-2xl font-semibold mb-2 text-gray-700">Spending Time with Friends</h2>
+        <p class="text-gray-600">
+          Whether it’s hanging out, watching movies, or grabbing a meal together, spending time with friends helps me relax and have fun.
+        </p>
+      </div>
+    </div>
+
+  </div>
+
+</body>
+</html>
